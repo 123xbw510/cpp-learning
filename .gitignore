@@ -1,0 +1,13 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+*.out
+*.gch
+
+# 本地工具配置(权限等),不上传
+.claude/
+
+
+# 废弃的旧构建目录(源文件在 build\ 里,不能整个忽略 build)
+build/Debug/build/

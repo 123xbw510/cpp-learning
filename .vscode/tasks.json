@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "C/C++: g++ 生成活动文件",
+            "command": "C:/mingw64/mingw64/bin/g++.exe",
+            "args": [
+                "-g",
+                "-static",
+                "-fexec-charset=GBK",
+                "${file}",
+                "-o",
+                "${fileDirname}\\cc.exe"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "编译当前文件为同目录下的 cc.exe(-static 全静态链接,避免与 PATH 中其他 MinGW DLL 冲突)"
+        }
+    ]
+}
